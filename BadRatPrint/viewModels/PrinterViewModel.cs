@@ -7,16 +7,30 @@ namespace BadRatPrint.ViewModels
     internal class PrinterViewModel
     {
         private readonly PrinterService printerService = new();
+        private List<PrinterInfo> todasImpressoras = new();
+        private string pesquisa = "";
 
         public BindingList<PrinterInfo> Impressoras { get; } = new();
 
         public void CarregarImpressoras()
         {
+            todasImpressoras = printerService.ListarImpressoras();
+            PesquisarImpressoras(pesquisa);
+        }
+
+        public void PesquisarImpressoras(string texto)
+        {
+            pesquisa = texto.Trim();
+
             Impressoras.Clear();
 
-            foreach (var impressora in printerService.ListarImpressoras())
+            foreach (var impressora in todasImpressoras)
             {
-                Impressoras.Add(impressora);
+                if (impressora.Nome.Contains(pesquisa,
+                    StringComparison.OrdinalIgnoreCase))
+                {
+                    Impressoras.Add(impressora);
+                }
             }
         }
     }

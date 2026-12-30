@@ -39,16 +39,16 @@
             label4 = new Label();
             cmbFabricante = new ComboBox();
             dgvImpressoras = new DataGridView();
-            dataGridView2 = new DataGridView();
-            label5 = new Label();
-            checkedListBox1 = new CheckedListBox();
-            button1 = new Button();
-            button2 = new Button();
-            Selecionar = new DataGridViewCheckBoxColumn();
+            colSelecionar = new DataGridViewCheckBoxColumn();
             Impressora = new DataGridViewTextBoxColumn();
             Porta = new DataGridViewTextBoxColumn();
             Driver = new DataGridViewTextBoxColumn();
             Status = new DataGridViewTextBoxColumn();
+            dataGridView2 = new DataGridView();
+            label5 = new Label();
+            checkedListBox1 = new CheckedListBox();
+            btnDesinstalar = new Button();
+            button2 = new Button();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvImpressoras).BeginInit();
@@ -105,6 +105,8 @@
             txtPesquisar.Size = new Size(350, 25);
             txtPesquisar.TabIndex = 1;
             txtPesquisar.Text = "Nome ou modelo...";
+            txtPesquisar.TextChanged += txtPesquisar_TextChanged;
+            txtPesquisar.KeyDown += txtPesquisar_KeyDown;
             // 
             // btnAtualizar
             // 
@@ -119,6 +121,7 @@
             btnAtualizar.Text = "Atualizar";
             btnAtualizar.TextAlign = ContentAlignment.MiddleRight;
             btnAtualizar.UseVisualStyleBackColor = false;
+            btnAtualizar.Click += btnAtualizar_Click;
             // 
             // label3
             // 
@@ -156,7 +159,7 @@
             dgvImpressoras.CellBorderStyle = DataGridViewCellBorderStyle.None;
             dgvImpressoras.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
             dgvImpressoras.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvImpressoras.Columns.AddRange(new DataGridViewColumn[] { Selecionar, Impressora, Porta, Driver, Status });
+            dgvImpressoras.Columns.AddRange(new DataGridViewColumn[] { colSelecionar, Impressora, Porta, Driver, Status });
             dgvImpressoras.EnableHeadersVisualStyles = false;
             dgvImpressoras.GridColor = Color.White;
             dgvImpressoras.Location = new Point(12, 175);
@@ -165,6 +168,39 @@
             dgvImpressoras.Size = new Size(959, 288);
             dgvImpressoras.TabIndex = 7;
             dgvImpressoras.CellContentClick += dgvImpressoras_CellContentClick;
+            dgvImpressoras.CellValueChanged += dgvImpressoras_CellValueChanged;
+            dgvImpressoras.CurrentCellDirtyStateChanged += dgvImpressoras_CurrentCellDirtyStateChanged;
+            // 
+            // colSelecionar
+            // 
+            colSelecionar.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            colSelecionar.HeaderText = "";
+            colSelecionar.Name = "colSelecionar";
+            colSelecionar.Width = 30;
+            // 
+            // Impressora
+            // 
+            Impressora.DataPropertyName = "Nome";
+            Impressora.HeaderText = "Impressora";
+            Impressora.Name = "Impressora";
+            // 
+            // Porta
+            // 
+            Porta.DataPropertyName = "Porta";
+            Porta.HeaderText = "Porta";
+            Porta.Name = "Porta";
+            // 
+            // Driver
+            // 
+            Driver.DataPropertyName = "Driver";
+            Driver.HeaderText = "Driver";
+            Driver.Name = "Driver";
+            // 
+            // Status
+            // 
+            Status.DataPropertyName = "Status";
+            Status.HeaderText = "Status";
+            Status.Name = "Status";
             // 
             // dataGridView2
             // 
@@ -198,23 +234,24 @@
             checkedListBox1.Size = new Size(512, 60);
             checkedListBox1.TabIndex = 10;
             // 
-            // button1
+            // btnDesinstalar
             // 
-            button1.BackColor = Color.FromArgb(220, 38, 38);
-            button1.Enabled = false;
-            button1.FlatAppearance.BorderSize = 0;
-            button1.FlatStyle = FlatStyle.Flat;
-            button1.ForeColor = Color.White;
-            button1.Image = (Image)resources.GetObject("button1.Image");
-            button1.ImageAlign = ContentAlignment.MiddleLeft;
-            button1.Location = new Point(12, 597);
-            button1.Margin = new Padding(0);
-            button1.Name = "button1";
-            button1.Size = new Size(180, 53);
-            button1.TabIndex = 11;
-            button1.Text = "Desinstalar selecionadas";
-            button1.TextAlign = ContentAlignment.MiddleRight;
-            button1.UseVisualStyleBackColor = false;
+            btnDesinstalar.BackColor = Color.FromArgb(220, 38, 38);
+            btnDesinstalar.Enabled = false;
+            btnDesinstalar.FlatAppearance.BorderSize = 0;
+            btnDesinstalar.FlatStyle = FlatStyle.Flat;
+            btnDesinstalar.ForeColor = Color.White;
+            btnDesinstalar.Image = (Image)resources.GetObject("btnDesinstalar.Image");
+            btnDesinstalar.ImageAlign = ContentAlignment.MiddleLeft;
+            btnDesinstalar.Location = new Point(12, 597);
+            btnDesinstalar.Margin = new Padding(0);
+            btnDesinstalar.Name = "btnDesinstalar";
+            btnDesinstalar.Size = new Size(180, 53);
+            btnDesinstalar.TabIndex = 11;
+            btnDesinstalar.Text = "Desinstalar selecionadas";
+            btnDesinstalar.TextAlign = ContentAlignment.MiddleRight;
+            btnDesinstalar.UseVisualStyleBackColor = false;
+            btnDesinstalar.Click += btnDesinstalar_Click;
             // 
             // button2
             // 
@@ -227,37 +264,7 @@
             button2.TabIndex = 12;
             button2.Text = "Fechar";
             button2.UseVisualStyleBackColor = false;
-            // 
-            // Selecionar
-            // 
-            Selecionar.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
-            Selecionar.HeaderText = "";
-            Selecionar.Name = "Selecionar";
-            Selecionar.Width = 30;
-            // 
-            // Impressora
-            // 
-            Impressora.DataPropertyName = "Nome";
-            Impressora.HeaderText = "Impressora";
-            Impressora.Name = "Impressora";
-            // 
-            // Porta
-            // 
-            Porta.DataPropertyName = "Porta";
-            Porta.HeaderText = "Porta";
-            Porta.Name = "Porta";
-            // 
-            // Driver
-            // 
-            Driver.DataPropertyName = "Driver";
-            Driver.HeaderText = "Driver";
-            Driver.Name = "Driver";
-            // 
-            // Status
-            // 
-            Status.DataPropertyName = "Status";
-            Status.HeaderText = "Status";
-            Status.Name = "Status";
+            button2.Click += button2_Click;
             // 
             // frmPrincipal
             // 
@@ -267,7 +274,7 @@
             BackColor = Color.WhiteSmoke;
             ClientSize = new Size(983, 677);
             Controls.Add(button2);
-            Controls.Add(button1);
+            Controls.Add(btnDesinstalar);
             Controls.Add(checkedListBox1);
             Controls.Add(label5);
             Controls.Add(dataGridView2);
@@ -308,10 +315,10 @@
         private DataGridView dataGridView2;
         private Label label5;
         private CheckedListBox checkedListBox1;
-        private Button button1;
+        private Button btnDesinstalar;
         private Button button2;
         private PictureBox pictureBox1;
-        private DataGridViewCheckBoxColumn Selecionar;
+        private DataGridViewCheckBoxColumn colSelecionar;
         private DataGridViewTextBoxColumn Impressora;
         private DataGridViewTextBoxColumn Porta;
         private DataGridViewTextBoxColumn Driver;
