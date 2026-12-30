@@ -29,20 +29,287 @@
         private void InitializeComponent()
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmPrincipal));
+            pnlCabecalho = new Panel();
+            label1 = new Label();
+            label2 = new Label();
+            txtPesquisar = new TextBox();
+            btnAtualizar = new Button();
+            label3 = new Label();
+            label4 = new Label();
+            cmbFabricante = new ComboBox();
+            dgvImpressoras = new DataGridView();
+            dataGridView2 = new DataGridView();
+            Selecionar = new DataGridViewCheckBoxColumn();
+            Impressora = new DataGridViewTextBoxColumn();
+            Porta = new DataGridViewTextBoxColumn();
+            Driver = new DataGridViewTextBoxColumn();
+            Status = new DataGridViewTextBoxColumn();
+            label5 = new Label();
+            checkedListBox1 = new CheckedListBox();
+            button1 = new Button();
+            button2 = new Button();
+            pictureBox1 = new PictureBox();
+            pnlCabecalho.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvImpressoras).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
+            // 
+            // pnlCabecalho
+            // 
+            pnlCabecalho.BackColor = Color.FromArgb(23, 42, 67);
+            pnlCabecalho.Controls.Add(pictureBox1);
+            pnlCabecalho.Controls.Add(label2);
+            pnlCabecalho.Controls.Add(label1);
+            pnlCabecalho.Location = new Point(0, 0);
+            pnlCabecalho.Name = "pnlCabecalho";
+            pnlCabecalho.Size = new Size(983, 79);
+            pnlCabecalho.TabIndex = 0;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            label1.ForeColor = Color.White;
+            label1.Location = new Point(119, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(198, 19);
+            label1.TabIndex = 0;
+            label1.Text = "Gerenciador de impressoras";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 10F);
+            label2.ForeColor = Color.White;
+            label2.Location = new Point(137, 39);
+            label2.Name = "label2";
+            label2.Size = new Size(359, 19);
+            label2.TabIndex = 1;
+            label2.Text = "Identifique e remova impressoras instaladas no Windows.";
+            // 
+            // txtPesquisar
+            // 
+            txtPesquisar.Font = new Font("Segoe UI", 10F);
+            txtPesquisar.Location = new Point(30, 124);
+            txtPesquisar.Name = "txtPesquisar";
+            txtPesquisar.Size = new Size(350, 25);
+            txtPesquisar.TabIndex = 1;
+            txtPesquisar.Text = "Nome ou modelo...";
+            // 
+            // btnAtualizar
+            // 
+            btnAtualizar.BackColor = Color.FromArgb(226, 232, 240);
+            btnAtualizar.FlatStyle = FlatStyle.Flat;
+            btnAtualizar.Image = (Image)resources.GetObject("btnAtualizar.Image");
+            btnAtualizar.ImageAlign = ContentAlignment.MiddleLeft;
+            btnAtualizar.Location = new Point(797, 117);
+            btnAtualizar.Name = "btnAtualizar";
+            btnAtualizar.Size = new Size(84, 37);
+            btnAtualizar.TabIndex = 3;
+            btnAtualizar.Text = "Atualizar";
+            btnAtualizar.TextAlign = ContentAlignment.MiddleRight;
+            btnAtualizar.UseVisualStyleBackColor = false;
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(12, 101);
+            label3.Name = "label3";
+            label3.Size = new Size(134, 17);
+            label3.TabIndex = 4;
+            label3.Text = "Pesquisar impressora";
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(407, 101);
+            label4.Name = "label4";
+            label4.Size = new Size(68, 17);
+            label4.TabIndex = 5;
+            label4.Text = "Fabricante";
+            // 
+            // cmbFabricante
+            // 
+            cmbFabricante.FormattingEnabled = true;
+            cmbFabricante.Location = new Point(424, 124);
+            cmbFabricante.Name = "cmbFabricante";
+            cmbFabricante.Size = new Size(350, 25);
+            cmbFabricante.TabIndex = 6;
+            cmbFabricante.Text = "Todos";
+            // 
+            // dgvImpressoras
+            // 
+            dgvImpressoras.AllowUserToAddRows = false;
+            dgvImpressoras.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvImpressoras.BackgroundColor = Color.White;
+            dgvImpressoras.BorderStyle = BorderStyle.None;
+            dgvImpressoras.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dgvImpressoras.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dgvImpressoras.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvImpressoras.Columns.AddRange(new DataGridViewColumn[] { Selecionar, Impressora, Porta, Driver, Status });
+            dgvImpressoras.EnableHeadersVisualStyles = false;
+            dgvImpressoras.GridColor = Color.White;
+            dgvImpressoras.Location = new Point(12, 175);
+            dgvImpressoras.Name = "dgvImpressoras";
+            dgvImpressoras.RowHeadersVisible = false;
+            dgvImpressoras.Size = new Size(959, 288);
+            dgvImpressoras.TabIndex = 7;
+            // 
+            // dataGridView2
+            // 
+            dataGridView2.BackgroundColor = Color.White;
+            dataGridView2.BorderStyle = BorderStyle.None;
+            dataGridView2.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView2.Location = new Point(12, 469);
+            dataGridView2.Name = "dataGridView2";
+            dataGridView2.Size = new Size(959, 113);
+            dataGridView2.TabIndex = 8;
+            // 
+            // Selecionar
+            // 
+            Selecionar.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
+            Selecionar.HeaderText = "";
+            Selecionar.Name = "Selecionar";
+            Selecionar.Width = 30;
+            // 
+            // Impressora
+            // 
+            Impressora.HeaderText = "Impressora";
+            Impressora.Name = "Impressora";
+            // 
+            // Porta
+            // 
+            Porta.HeaderText = "Porta";
+            Porta.Name = "Porta";
+            // 
+            // Driver
+            // 
+            Driver.HeaderText = "Driver";
+            Driver.Name = "Driver";
+            // 
+            // Status
+            // 
+            Status.HeaderText = "Status";
+            Status.Name = "Status";
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.BackColor = Color.White;
+            label5.Font = new Font("Segoe UI", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label5.Location = new Point(30, 477);
+            label5.Name = "label5";
+            label5.Size = new Size(159, 17);
+            label5.TabIndex = 9;
+            label5.Text = "Opções de desinstalação";
+            // 
+            // checkedListBox1
+            // 
+            checkedListBox1.BorderStyle = BorderStyle.None;
+            checkedListBox1.FormattingEnabled = true;
+            checkedListBox1.Items.AddRange(new object[] { "Remover impressora selecionada", "Remover driver, se não estiver em uso", "Remover porta, se não estiver em uso" });
+            checkedListBox1.Location = new Point(47, 507);
+            checkedListBox1.Name = "checkedListBox1";
+            checkedListBox1.Size = new Size(512, 60);
+            checkedListBox1.TabIndex = 10;
+            // 
+            // button1
+            // 
+            button1.BackColor = Color.FromArgb(220, 38, 38);
+            button1.Enabled = false;
+            button1.FlatAppearance.BorderSize = 0;
+            button1.FlatStyle = FlatStyle.Flat;
+            button1.ForeColor = Color.White;
+            button1.Image = (Image)resources.GetObject("button1.Image");
+            button1.ImageAlign = ContentAlignment.MiddleLeft;
+            button1.Location = new Point(12, 597);
+            button1.Margin = new Padding(0);
+            button1.Name = "button1";
+            button1.Size = new Size(180, 53);
+            button1.TabIndex = 11;
+            button1.Text = "Desinstalar selecionadas";
+            button1.TextAlign = ContentAlignment.MiddleRight;
+            button1.UseVisualStyleBackColor = false;
+            // 
+            // button2
+            // 
+            button2.BackColor = Color.White;
+            button2.FlatStyle = FlatStyle.Flat;
+            button2.Location = new Point(896, 597);
+            button2.Margin = new Padding(0);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 53);
+            button2.TabIndex = 12;
+            button2.Text = "Fechar";
+            button2.UseVisualStyleBackColor = false;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(13, 12);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(100, 50);
+            pictureBox1.TabIndex = 2;
+            pictureBox1.TabStop = false;
             // 
             // frmPrincipal
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             AutoValidate = AutoValidate.EnablePreventFocusChange;
-            ClientSize = new Size(800, 450);
+            BackColor = Color.WhiteSmoke;
+            ClientSize = new Size(983, 677);
+            Controls.Add(button2);
+            Controls.Add(button1);
+            Controls.Add(checkedListBox1);
+            Controls.Add(label5);
+            Controls.Add(dataGridView2);
+            Controls.Add(dgvImpressoras);
+            Controls.Add(cmbFabricante);
+            Controls.Add(label4);
+            Controls.Add(label3);
+            Controls.Add(btnAtualizar);
+            Controls.Add(txtPesquisar);
+            Controls.Add(pnlCabecalho);
+            Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Icon = (Icon)resources.GetObject("$this.Icon");
+            Margin = new Padding(4, 4, 4, 4);
+            MinimumSize = new Size(850, 675);
             Name = "frmPrincipal";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Bad Rat Print";
+            pnlCabecalho.ResumeLayout(false);
+            pnlCabecalho.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dgvImpressoras).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridView2).EndInit();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private Panel pnlCabecalho;
+        private Label label1;
+        private Label label2;
+        private TextBox txtPesquisar;
+        private Button btnAtualizar;
+        private Label label3;
+        private Label label4;
+        private ComboBox cmbFabricante;
+        private DataGridView dgvImpressoras;
+        private DataGridView dataGridView2;
+        private DataGridViewCheckBoxColumn Selecionar;
+        private DataGridViewTextBoxColumn Impressora;
+        private DataGridViewTextBoxColumn Porta;
+        private DataGridViewTextBoxColumn Driver;
+        private DataGridViewTextBoxColumn Status;
+        private Label label5;
+        private CheckedListBox checkedListBox1;
+        private Button button1;
+        private Button button2;
+        private PictureBox pictureBox1;
     }
 }

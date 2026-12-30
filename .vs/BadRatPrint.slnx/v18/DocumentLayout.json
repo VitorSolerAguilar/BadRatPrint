@@ -3,7 +3,11 @@
   "WorkspaceRootPath": "D:\\BadRatPrint\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{55DDC8C6-0287-452F-B0BD-9E83A0DD7311}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55DDC8C6-0287-452F-B0BD-9E83A0DD7311}|BadRatPrint\\BadRatPrint.csproj|D:\\BadRatPrint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{55DDC8C6-0287-452F-B0BD-9E83A0DD7311}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -29,8 +33,20 @@
               "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs [Projeto]",
               "RelativeToolTip": "BadRatPrint\\view\\Form1.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T19:42:11.152Z",
+              "WhenOpened": "2026-12-30T20:45:34.575Z",
               "EditorCaption": " [Projeto]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs",
+              "RelativeDocumentMoniker": "BadRatPrint\\view\\Form1.cs",
+              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs [Projeto]",
+              "RelativeToolTip": "BadRatPrint\\view\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T19:42:11.152Z",
               "OwnerCaption": "%2"
             }
           ]
