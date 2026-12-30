@@ -16,3 +16,9 @@ D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPrint.pdb
 D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPrint.genruntimeconfig.cache
 D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\ref\BadRatPrint.dll
 D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPr.63D4AF89.Up2Date
+D:\BadRatPrint\BadRatPrint\bin\Debug\net10.0-windows\System.CodeDom.dll
+D:\BadRatPrint\BadRatPrint\bin\Debug\net10.0-windows\System.Management.dll
+D:\BadRatPrint\BadRatPrint\bin\Debug\net10.0-windows\runtimes\win\lib\net10.0\System.Management.dll
+D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPrint.csproj.AssemblyReference.cache
+D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPrint.Properties.Resources.resources
+D:\BadRatPrint\BadRatPrint\obj\Debug\net10.0-windows\BadRatPrint.sourcelink.json

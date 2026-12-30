@@ -243,13 +243,13 @@
   </data>
   <data name="btnAtualizar.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8
-        YQUAAAAJcEhZcwAAAHUAAAB1AePCB2UAAAAZdEVYdFNvZnR3YXJlAHd3dy5pbmtzY2FwZS5vcmeb7jwa
-        AAAA6UlEQVQ4T63Su2oCURRG4bERwUZrESTYqF3AoEVa3yCVSiAhiH0QxbyEWFgZLyAI9tZesPMBQmrx
-        ObL+2dFCZlRGF3yw5xTHcc5x7tkLkjY6KTTQwwhfyOFsXZQwxAKvKOIRH/9rU8ThmTbY48198q6CFaLu
-        00mf+MEWMy34VMW3jcFbIm1jsN7RstF6QtjGq9LH1cc+pqPS4rXpx/I2Wm2c+/oXe8DaxuDpaHR5/OpA
-        R7zDQAun6XLokmiTkBY8quEXc/fJoxgm0N+po4Bn6CpvMEYWvhscyqCJPvTquqUJqAjKNt6c4/wBq+ci
-        /Ep7twEAAAAASUVORK5CYII=
+        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
+        cgAAAHIBsYahGgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAADpSURBVDhPrdK7
+        agJRFEbhsRHBRmsRJNioXcCgRVrfIJVKICGIfRDFvIRYWBkvIAj21l6w8wFCavE5sv7Z0UJmVEYXfLDn
+        FMdxznHu2QuSNjopNNDDCF/I4WxdlDDEAq8o4hEf/2tTxOGZNtjjzX3yroIVou7TSZ/4wRYzLfhUxbeN
+        wVsibWOw3tGy0XpC2Mar0sfVxz6mo9LitenH8jZabZz7+hd7wNrG4OlodHn86kBHvMNAC6fpcuiSaJOQ
+        Fjyq4Rdz98mjGCbQ36mjgGfoKm8wRha+GxzKoIk+9Oq6pQmoCMo23pzj/AGr5yL8Snu3AQAAAABJRU5E
+        rkJggg==
 </value>
   </data>
   <metadata name="Selecionar.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -270,7 +270,7 @@
   <data name="button1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAA
-        VwAAAFcBDhTleAAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAACoSURBVDhP5dM9
+        VAAAAFQBo63EFQAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAACoSURBVDhP5dM9
         DgFhEIfxVyNKpUqUewClwjEcQaN3Ib0D7AGUCidwAFGSKDwPQ9bHrreg8k9+yZjMTDY2m2oywRH7YG3v
         bVoYPJlhUfltba86I3dTGxscsM7krDvuXtLDFuNMzrpzTxcldlh+4Iyz7jykwOpaNsYZZ1/y1QNT+Iij
         YG3PZB3wn/Y1zYO1PfMvB4booB+s7ZmsA0357YETbp9wHWfiQEpnE3VK+TSkA+IAAAAASUVORK5CYII=

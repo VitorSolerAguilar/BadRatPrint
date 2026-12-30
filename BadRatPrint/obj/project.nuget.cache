@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "0Cs9Rk6O8FE=",
+  "dgSpecHash": "mwXkzoc0Tt4=",
   "success": true,
   "projectFilePath": "D:\\BadRatPrint\\BadRatPrint\\BadRatPrint.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Vitor Soler Aguilar\\.nuget\\packages\\system.codedom\\11.0.1\\system.codedom.11.0.1.nupkg.sha512",
+    "C:\\Users\\Vitor Soler Aguilar\\.nuget\\packages\\system.management\\11.0.1\\system.management.11.0.1.nupkg.sha512"
+  ],
   "logs": []
 }
