@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BadRatPrint")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e438f540e26660035188e1c634ff72772cf7c81e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f0010a16f0adad5b2cbf61a97a6d77e2a84e97ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("BadRatPrint")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BadRatPrint")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

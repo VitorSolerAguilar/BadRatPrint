@@ -31,6 +31,7 @@ namespace BadRatPrint
         {
             printerViewModel.PesquisarImpressoras(txtPesquisar.Text);
         }
+
         private void txtPesquisar_KeyDown(object sender, KeyEventArgs e)
         {
             if (e.KeyCode == Keys.Enter)
@@ -59,20 +60,46 @@ namespace BadRatPrint
 
         private void btnDesinstalar_Click(object sender, EventArgs e)
         {
-            var selecionadas = dgvImpressoras.Rows
-                .Cast<DataGridViewRow>().Where(linha => linha.Cells["colSelecionar"].Value is true)
+            var selecionadas = dgvImpressoras.Rows.Cast<DataGridViewRow>().Where(linha => linha.Cells["colSelecionar"].Value is true)
                 .Select(linha => (PrinterInfo)linha.DataBoundItem).ToList();
 
             if (selecionadas.Count == 0)
                 return;
 
-            string nomes = string.Join("\n",selecionadas.Select(impressora => impressora.Nome));
+            if (!chkRemoverImpressora.Checked)
+            {
+                MessageBox.Show("Marque a opção de remover impressora.");
+                return;
+            }
 
-            var confirmacao = MessageBox.Show($"Deseja remover as seguintes impressoras?\n\n{nomes}","Confirmar desinstalação",
-                MessageBoxButtons.YesNo, MessageBoxIcon.Warning,MessageBoxDefaultButton.Button2);
+            string nomes = string.Join("\n", selecionadas.Select(impressora => impressora.Nome));
+
+            var confirmacao = MessageBox.Show($"Deseja remover as seguintes impressoras?\n\n{nomes}", "Confirmar desinstalação",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Warning, MessageBoxDefaultButton.Button2);
 
             if (confirmacao != DialogResult.Yes)
                 return;
+
+            try
+            {
+                foreach (var impressora in selecionadas)
+                {
+                    printerViewModel.RemoverImpressora(impressora);
+                }
+
+                MessageBox.Show("Impressoras removidas com sucesso!");
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message, "Erro na desinstalação",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+            finally
+            {
+                btnDesinstalar.Enabled = false;
+            }
         }
+
+
     }
 }

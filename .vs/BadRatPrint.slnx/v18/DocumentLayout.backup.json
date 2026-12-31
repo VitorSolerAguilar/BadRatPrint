@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\BadRatPrint\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|D:\\BadRatPrint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\services\\printerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\services\\printerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\viewmodels\\printerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\viewmodels\\printerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|d:\\badratprint\\badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E92D93C-F353-C7AC-BD1E-B386FB74E299}|BadRatPrint\\BadRatPrint.csproj|solutionrelative:badratprint\\view\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,20 +26,47 @@
       "DocumentGroups": [
         {
           "DockedHeight": 279,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
+              "Title": "PrinterViewModel.cs",
+              "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\viewModels\\PrinterViewModel.cs",
+              "RelativeDocumentMoniker": "BadRatPrint\\viewModels\\PrinterViewModel.cs",
+              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\viewModels\\PrinterViewModel.cs",
+              "RelativeToolTip": "BadRatPrint\\viewModels\\PrinterViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T00:05:31.882Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs",
               "RelativeDocumentMoniker": "BadRatPrint\\view\\Form1.cs",
-              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs*",
-              "RelativeToolTip": "BadRatPrint\\view\\Form1.cs*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAjAAAAAAAAAA==",
+              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs",
+              "RelativeToolTip": "BadRatPrint\\view\\Form1.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wGYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T21:04:57.618Z",
-              "IsPinned": true,
+              "WhenOpened": "2026-12-30T23:55:40.392Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PrinterService.cs",
+              "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\services\\PrinterService.cs",
+              "RelativeDocumentMoniker": "BadRatPrint\\services\\PrinterService.cs",
+              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\services\\PrinterService.cs*",
+              "RelativeToolTip": "BadRatPrint\\services\\PrinterService.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-31T00:04:53.459Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -45,29 +76,15 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Form1.cs [Projeto]",
               "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs",
               "RelativeDocumentMoniker": "BadRatPrint\\view\\Form1.cs",
-              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs [Projeto]*",
-              "RelativeToolTip": "BadRatPrint\\view\\Form1.cs [Projeto]*",
+              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\view\\Form1.cs [Projeto]",
+              "RelativeToolTip": "BadRatPrint\\view\\Form1.cs [Projeto]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T20:45:34.575Z",
+              "WhenOpened": "2026-12-30T23:55:36.703Z",
               "EditorCaption": " [Projeto]",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PrinterViewModel.cs",
-              "DocumentMoniker": "D:\\BadRatPrint\\BadRatPrint\\viewModels\\PrinterViewModel.cs",
-              "RelativeDocumentMoniker": "BadRatPrint\\viewModels\\PrinterViewModel.cs",
-              "ToolTip": "D:\\BadRatPrint\\BadRatPrint\\viewModels\\PrinterViewModel.cs",
-              "RelativeToolTip": "BadRatPrint\\viewModels\\PrinterViewModel.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAA2AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T21:05:24.81Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             }
           ]

@@ -44,11 +44,13 @@
             Porta = new DataGridViewTextBoxColumn();
             Driver = new DataGridViewTextBoxColumn();
             Status = new DataGridViewTextBoxColumn();
-            dataGridView2 = new DataGridView();
             label5 = new Label();
-            checkedListBox1 = new CheckedListBox();
             btnDesinstalar = new Button();
             button2 = new Button();
+            chkRemoverImpressora = new CheckBox();
+            chkRemoverDriver = new CheckBox();
+            dataGridView2 = new DataGridView();
+            chkRemoverPorta = new CheckBox();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvImpressoras).BeginInit();
@@ -202,17 +204,6 @@
             Status.HeaderText = "Status";
             Status.Name = "Status";
             // 
-            // dataGridView2
-            // 
-            dataGridView2.BackgroundColor = Color.White;
-            dataGridView2.BorderStyle = BorderStyle.None;
-            dataGridView2.CellBorderStyle = DataGridViewCellBorderStyle.None;
-            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView2.Location = new Point(12, 469);
-            dataGridView2.Name = "dataGridView2";
-            dataGridView2.Size = new Size(959, 113);
-            dataGridView2.TabIndex = 8;
-            // 
             // label5
             // 
             label5.AutoSize = true;
@@ -223,16 +214,6 @@
             label5.Size = new Size(159, 17);
             label5.TabIndex = 9;
             label5.Text = "Opções de desinstalação";
-            // 
-            // checkedListBox1
-            // 
-            checkedListBox1.BorderStyle = BorderStyle.None;
-            checkedListBox1.FormattingEnabled = true;
-            checkedListBox1.Items.AddRange(new object[] { "Remover impressora selecionada", "Remover driver, se não estiver em uso", "Remover porta, se não estiver em uso" });
-            checkedListBox1.Location = new Point(47, 507);
-            checkedListBox1.Name = "checkedListBox1";
-            checkedListBox1.Size = new Size(512, 60);
-            checkedListBox1.TabIndex = 10;
             // 
             // btnDesinstalar
             // 
@@ -266,6 +247,50 @@
             button2.UseVisualStyleBackColor = false;
             button2.Click += button2_Click;
             // 
+            // chkRemoverImpressora
+            // 
+            chkRemoverImpressora.AutoSize = true;
+            chkRemoverImpressora.BackColor = Color.White;
+            chkRemoverImpressora.Location = new Point(58, 497);
+            chkRemoverImpressora.Name = "chkRemoverImpressora";
+            chkRemoverImpressora.Size = new Size(222, 21);
+            chkRemoverImpressora.TabIndex = 13;
+            chkRemoverImpressora.Text = "Remover impressora selecionada";
+            chkRemoverImpressora.UseVisualStyleBackColor = false;
+            // 
+            // chkRemoverDriver
+            // 
+            chkRemoverDriver.AutoSize = true;
+            chkRemoverDriver.BackColor = Color.White;
+            chkRemoverDriver.Location = new Point(58, 524);
+            chkRemoverDriver.Name = "chkRemoverDriver";
+            chkRemoverDriver.Size = new Size(252, 21);
+            chkRemoverDriver.TabIndex = 14;
+            chkRemoverDriver.Text = "Remover driver, se não estiver em uso";
+            chkRemoverDriver.UseVisualStyleBackColor = false;
+            // 
+            // dataGridView2
+            // 
+            dataGridView2.BackgroundColor = Color.White;
+            dataGridView2.BorderStyle = BorderStyle.None;
+            dataGridView2.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dataGridView2.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridView2.Location = new Point(12, 469);
+            dataGridView2.Name = "dataGridView2";
+            dataGridView2.Size = new Size(959, 113);
+            dataGridView2.TabIndex = 8;
+            // 
+            // chkRemoverPorta
+            // 
+            chkRemoverPorta.AutoSize = true;
+            chkRemoverPorta.BackColor = Color.White;
+            chkRemoverPorta.Location = new Point(58, 551);
+            chkRemoverPorta.Name = "chkRemoverPorta";
+            chkRemoverPorta.Size = new Size(250, 21);
+            chkRemoverPorta.TabIndex = 15;
+            chkRemoverPorta.Text = "Remover porta, se não estiver em uso";
+            chkRemoverPorta.UseVisualStyleBackColor = false;
+            // 
             // frmPrincipal
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
@@ -273,9 +298,11 @@
             AutoValidate = AutoValidate.EnablePreventFocusChange;
             BackColor = Color.WhiteSmoke;
             ClientSize = new Size(983, 677);
+            Controls.Add(chkRemoverPorta);
+            Controls.Add(chkRemoverDriver);
+            Controls.Add(chkRemoverImpressora);
             Controls.Add(button2);
             Controls.Add(btnDesinstalar);
-            Controls.Add(checkedListBox1);
             Controls.Add(label5);
             Controls.Add(dataGridView2);
             Controls.Add(dgvImpressoras);
@@ -312,7 +339,6 @@
         private Label label4;
         private ComboBox cmbFabricante;
         private DataGridView dgvImpressoras;
-        private DataGridView dataGridView2;
         private Label label5;
         private CheckedListBox checkedListBox1;
         private Button btnDesinstalar;
@@ -323,5 +349,9 @@
         private DataGridViewTextBoxColumn Porta;
         private DataGridViewTextBoxColumn Driver;
         private DataGridViewTextBoxColumn Status;
+        private CheckBox chkRemoverImpressora;
+        private CheckBox chkRemoverDriver;
+        private DataGridView dataGridView2;
+        private CheckBox chkRemoverPorta;
     }
 }

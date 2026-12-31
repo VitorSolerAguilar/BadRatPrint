@@ -10,7 +10,11 @@ namespace BadRatPrint.ViewModels
         private List<PrinterInfo> todasImpressoras = new();
         private string pesquisa = "";
 
+
         public BindingList<PrinterInfo> Impressoras { get; } = new();
+
+
+
 
         public void CarregarImpressoras()
         {
@@ -32,6 +36,19 @@ namespace BadRatPrint.ViewModels
                     Impressoras.Add(impressora);
                 }
             }
+        }
+
+        public void RemoverImpressora(PrinterInfo impressora)
+        {
+            printerService.RemoverImpressora(impressora.Nome);
+
+            CarregarImpressoras();
+        }
+
+        public void RemoverDriver(string nomeDriver)
+        {
+            printerService.RemoverDriver(nomeDriver);
+            CarregarImpressoras();
         }
     }
 }
