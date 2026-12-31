@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/mascote.png" width="210" alt="Mascote Bad Rat Printer">
+  <img src="BadRatPrint/icon/mascote.png" width="210" alt="Mascote Bad Rat Printer">
 </p>
 
 <h1 align="center">Bad Rat Printer</h1>
