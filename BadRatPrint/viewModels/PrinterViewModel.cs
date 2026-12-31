@@ -50,5 +50,25 @@ namespace BadRatPrint.ViewModels
             printerService.RemoverDriver(nomeDriver);
             CarregarImpressoras();
         }
+
+        public List<string> ListarDrivers()
+        {
+            return printerService.ListarDrivers();
+        }
+
+        public List<(string Nome, string Tipo)> ListarPortas()
+        {
+            return printerService.ListarPortas();
+        }
+
+        public void RemoverPorta(string nomePorta)
+        {
+            printerService.RemoverPorta(nomePorta);
+        }
+
+        public HashSet<string> ListarPortasEmUso()
+        {
+            return printerService.ListarPortasEmUso();
+        }
     }
 }

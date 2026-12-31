@@ -1,0 +1,42 @@
+# Compilação e publicação do .NET
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+artifacts/
+TestResults/
+*.binlog
+
+# Visual Studio e configurações locais
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.ide
+*.VC.db
+*.VC.VC.opendb
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Perfis de publicação locais e credenciais
+*.pubxml.user
+*.publishsettings
+.env
+.env.*
+!.env.example
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
